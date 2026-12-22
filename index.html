@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minhajur Rahaman | Data Analyst & BI Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Plus Jakarta Sans', sans-serif; }
+    body {
+      background-color: #050507;
+      color: #f4f4f5;
+      overflow-x: hidden;
+    }
+    .glow-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .glass-card {
+      background: linear-gradient(145deg, rgba(24, 24, 30, 0.72), rgba(14, 14, 18, 0.85));
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(16px);
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .glass-card:hover {
+      border-color: rgba(99, 102, 241, 0.45);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.22);
+    }
+    .avatar-ring {
+      background: linear-gradient(135deg, #6366f1, #a855f7, #14b8a6);
+      padding: 3px;
+      box-shadow: 0 0 50px rgba(99, 102, 241, 0.35);
+    }
+    .nav-active {
+      background: linear-gradient(135deg, #6366f1, #7c3aed) !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 18px rgba(99, 102, 241, 0.6);
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .text-gradient {
+      background: linear-gradient(to right, #818cf8, #c084fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white pb-28">
+
+  <!-- Ambient Glows -->
+  <div class="glow-orb w-[420px] h-[420px] bg-indigo-600/20 -top-20 -left-20"></div>
+  <div class="glow-orb w-[380px] h-[380px] bg-purple-600/15 top-[40%] -right-24"></div>
+  <div class="glow-orb w-[350px] h-[350px] bg-teal-600/10 bottom-10 left-[20%]"></div>
+
+  <!-- TOP BRAND BAR -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-[#050507]/75 backdrop-blur-xl border-b border-white/5">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2.5 font-extrabold tracking-tight text-lg">
+        <img src="photo.jpg" alt="Minhajur Rahaman" class="w-8 h-8 rounded-full object-cover ring-2 ring-indigo-500/60 shadow-lg shadow-indigo-500/30">
+        <span>MINHAJUR<span class="text-indigo-400">.</span></span>
+      </a>
+      <a href="#contact" class="text-xs font-semibold px-4 py-2 rounded-full border border-indigo-500/40 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500 hover:text-white transition">
+        Hire Me
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="pt-32 pb-16 px-5 max-w-5xl mx-auto">
+    <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+      
+      <!-- Avatar & Floating Socials -->
+      <div class="relative flex-shrink-0">
+        <div class="w-48 h-48 md:w-56 md:h-56 rounded-full avatar-ring">
+          <div class="w-full h-full rounded-full bg-[#0c0c10] flex items-center justify-center overflow-hidden">
+            <img src="photo.jpg" alt="Minhajur Rahaman" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <a href="https://linkedin.com/in/minhajurrahaman" target="_blank" title="LinkedIn"
+           class="absolute top-6 -right-3 w-11 h-11 rounded-full glass-card flex items-center justify-center text-zinc-200 hover:text-white hover:bg-indigo-500 transition shadow-xl">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/urMinhaj" target="_blank" title="GitHub"
+           class="absolute bottom-6 -right-3 w-11 h-11 rounded-full glass-card flex items-center justify-center text-zinc-200 hover:text-white hover:bg-indigo-500 transition shadow-xl">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+
+      <!-- Intro Content -->
+      <div class="text-center md:text-left">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-xs font-medium text-indigo-300 mb-5">
+          <span class="w-2 h-2 rounded-full bg-indigo-400 animate-ping"></span>
+          Available for new opportunities
+        </div>
+        <p class="text-xs uppercase tracking-[0.25em] text-zinc-400 font-semibold mb-2">Hi, I'm</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-2">
+          Minhajur <span class="text-gradient">Rahaman.</span>
+        </h1>
+        <h2 class="text-lg md:text-xl font-medium text-zinc-300 mb-5">
+          Data Analyst &amp; BI Enthusiast
+        </h2>
+        <p class="text-zinc-400 text-sm md:text-base leading-relaxed max-w-xl mb-8">
+          Computer Science and Engineering (CSE) graduate with hands-on experience in SQL, Python, Power BI, and Excel-based business analysis. Turning raw datasets into accurate KPI reports, interactive dashboards, and actionable business decisions.
+        </p>
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3.5">
+          <a href="#projects" class="px-7 py-3 rounded-full bg-white text-zinc-950 font-bold text-sm hover:bg-zinc-200 transition flex items-center gap-2 shadow-lg shadow-white/10">
+            View Projects <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+          <a href="Resume_for_KDS_2.pdf" download class="px-7 py-3 rounded-full glass-card text-zinc-100 font-semibold text-sm flex items-center gap-2">
+            Resume <i class="fa-solid fa-download text-xs text-indigo-400"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="grid grid-cols-3 gap-3 md:gap-6 mt-16 reveal">
+      <div class="glass-card rounded-2xl p-5 md:p-6 text-center md:text-left">
+        <div class="text-2xl md:text-4xl font-extrabold text-white">5+</div>
+        <div class="text-[11px] md:text-sm text-zinc-400 mt-1">Structured Datasets Cleaned</div>
+      </div>
+      <div class="glass-card rounded-2xl p-5 md:p-6 text-center md:text-left">
+        <div class="text-2xl md:text-4xl font-extrabold text-gradient">2.5M+</div>
+        <div class="text-[11px] md:text-sm text-zinc-400 mt-1">Rows Processed (ETL)</div>
+      </div>
+      <div class="glass-card rounded-2xl p-5 md:p-6 text-center md:text-left">
+        <div class="text-2xl md:text-4xl font-extrabold text-white">4,449</div>
+        <div class="text-[11px] md:text-sm text-zinc-400 mt-1">Thesis Dialect Samples</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-3">Turning Raw Data <span class="text-gradient">Into Decisions.</span></h2>
+    <p class="text-zinc-400 text-sm md:text-base max-w-2xl mb-8 leading-relaxed">
+      I'm Minhajur Rahaman, a CSE graduate from BGC Trust University Bangladesh based in Chattogram. I focus on clean data pipelines, exploratory data analysis, and clear executive reporting.
+    </p>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="glass-card rounded-2xl p-7">
+        <div class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4"><i class="fa-solid fa-chart-pie"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2">Business Intelligence Focus</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Designing clean Power BI dashboards, custom DAX measures, and Excel KPI reports that give teams immediate operational visibility.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-7">
+        <div class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-4"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2">Analytical Problem Solver</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Building RAM-safe ETL pipelines, resolving dirty/missing data, running thorough EDA, and conducting scenario modeling for decision-makers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-2">Core Technologies.</h2>
+    <p class="text-zinc-400 text-sm mb-8">Tools and analytical stack I use to process, model, and visualize data.</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5 mb-8">
+      <div class="glass-card rounded-2xl p-5 flex flex-col items-center gap-2.5 text-center">
+        <i class="fa-brands fa-python text-3xl text-indigo-400"></i><span class="text-xs font-semibold">Python</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col items-center gap-2.5 text-center">
+        <i class="fa-solid fa-database text-3xl text-sky-400"></i><span class="text-xs font-semibold">SQL</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col items-center gap-2.5 text-center">
+        <i class="fa-solid fa-chart-column text-3xl text-amber-400"></i><span class="text-xs font-semibold">Power BI &amp; DAX</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col items-center gap-2.5 text-center">
+        <i class="fa-solid fa-file-excel text-3xl text-emerald-400"></i><span class="text-xs font-semibold">Excel</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col items-center gap-2.5 text-center">
+        <i class="fa-brands fa-github text-3xl text-zinc-200"></i><span class="text-xs font-semibold">Git &amp; GitHub</span>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="glass-card rounded-2xl p-6">
+        <h3 class="font-bold text-indigo-400 mb-3 text-sm uppercase tracking-wider">Proficient</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><i class="fa-solid fa-circle-check text-indigo-400 mr-2"></i>Python (Pandas, NumPy, Seaborn)</li>
+          <li><i class="fa-solid fa-circle-check text-indigo-400 mr-2"></i>SQL &amp; Relational Data</li>
+          <li><i class="fa-solid fa-circle-check text-indigo-400 mr-2"></i>Excel (Pivot Tables, Formulas)</li>
+          <li><i class="fa-solid fa-circle-check text-indigo-400 mr-2"></i>Power BI (DAX)</li>
+        </ul>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <h3 class="font-bold text-purple-400 mb-3 text-sm uppercase tracking-wider">Comfortable</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><i class="fa-solid fa-circle-check text-purple-400 mr-2"></i>Data Cleaning &amp; Validation</li>
+          <li><i class="fa-solid fa-circle-check text-purple-400 mr-2"></i>Exploratory Data Analysis (EDA)</li>
+          <li><i class="fa-solid fa-circle-check text-purple-400 mr-2"></i>ETL Pipelines &amp; Scenario Modeling</li>
+          <li><i class="fa-solid fa-circle-check text-purple-400 mr-2"></i>KPI Dashboarding</li>
+        </ul>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <h3 class="font-bold text-teal-400 mb-3 text-sm uppercase tracking-wider">Research &amp; Tools</h3>
+        <ul class="space-y-2.5 text-sm text-zinc-300">
+          <li><i class="fa-solid fa-circle-check text-teal-400 mr-2"></i>Federated Learning (FedAvg/FedProx)</li>
+          <li><i class="fa-solid fa-circle-check text-teal-400 mr-2"></i>XLM-RoBERTa, LIME &amp; SHAP</li>
+          <li><i class="fa-solid fa-circle-check text-teal-400 mr-2"></i>Google Colab &amp; LaTeX</li>
+          <li><i class="fa-solid fa-circle-check text-teal-400 mr-2"></i>MS Office &amp; Google Workspace</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-2">Projects.</h2>
+    <p class="text-zinc-400 text-sm mb-8">Featured Data Analytics, BI, Excel, and Research Work.</p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Project 1: DSE -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="h-40 overflow-hidden border-b border-white/5 bg-zinc-900">
+            <img src="dse.png" alt="DSE Power BI Dashboard" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white mb-2">DSE Power BI Dashboard &amp; ETL</h3>
+            <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-4">
+              RAM-safe streaming Python ETL pipeline consolidating 220+ raw CSV files across 513 tickers. Interactive Power BI dashboard with custom DAX measures (2023–2026).
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Python</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">Power BI</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">DAX</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <a href="https://github.com/urMinhaj/dse-market-analysis-2023-vs-2026" target="_blank"
+             class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-center text-xs font-semibold transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-github"></i> View Repository
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: Retail SWYNEX -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="h-40 overflow-hidden border-b border-white/5 bg-zinc-900">
+            <img src="retail.png" alt="Retail Profitability Dashboard" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Retail Profitability Analysis</h3>
+            <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-4">
+              Audited 483 retail transaction records ($699,180.00 net revenue). Delivered Excel scenario-modeling workbook, executive memo, KPI dashboard, and presentation deck.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">Excel</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">Power BI</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">SQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <a href="https://github.com/urMinhaj/SWYNEX-Present-quantified-recommendations" target="_blank"
+             class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-center text-xs font-semibold transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-github"></i> View Repository
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3: Sales Excel Dashboard -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="h-40 overflow-hidden border-b border-white/5 bg-zinc-900">
+            <img src="sales_excel.png" alt="Sales Performance Excel Dashboard" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Sales Performance Excel Dashboard</h3>
+            <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-4">
+              Interactive Excel Sales Dashboard (Jan–Jun 2026) with 4 KPI cards, 5 PivotCharts, and 3 synchronized slicers built for management reporting.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">Excel</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">PivotTables</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">KPIs</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <a href="https://github.com/urMinhaj/Excel-Sales-Data-Cleanup-Project-Perfect" target="_blank"
+             class="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-center text-xs font-semibold transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-github"></i> View Repository
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 4: CUET EV Dashboard -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="h-40 overflow-hidden border-b border-white/5 bg-zinc-900">
+            <img src="cuet_ev.png" alt="CUET EV Dashboard" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Smart Campus EV Fleet Dashboard</h3>
+            <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-4">
+              Feasibility and route analysis dashboard for electric vehicle fleet deployment, featuring ROI comparisons, cash flow projections, and demand allocation.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-sky-500/10 text-sky-300 border border-sky-500/20">Excel</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-sky-500/10 text-sky-300 border border-sky-500/20">ROI Analysis</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-sky-500/10 text-sky-300 border border-sky-500/20">Forecasting</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <a href="https://github.com/urMinhaj/CUET-EV-Dashboard" target="_blank"
+             class="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-center text-xs font-semibold transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-github"></i> View Repository
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 5: Thesis -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="h-40 bg-gradient-to-br from-purple-600/30 via-slate-900 to-zinc-900 flex flex-col items-center justify-center border-b border-white/5 p-4 text-center">
+            <i class="fa-solid fa-brain text-3xl text-purple-400 mb-2"></i>
+            <span class="text-xs font-bold tracking-wider uppercase text-purple-300">4,449 Samples • Federated XAI</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-lg font-bold text-white mb-2">Chittagonian Sentiment Thesis</h3>
+            <p class="text-xs md:text-sm text-zinc-400 leading-relaxed mb-4">
+              Privacy-preserving Explainable Federated Learning framework under Non-IID splits evaluating XLM-RoBERTa, FedAvg, and FedProx with LIME &amp; SHAP.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">XLM-RoBERTa</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">FedAvg</span>
+              <span class="px-2.5 py-1 text-[10px] font-semibold rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">SHAP</span>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <div class="w-full py-2.5 rounded-xl border border-purple-500/30 bg-purple-500/10 text-purple-300 text-center text-xs font-semibold">
+            Thesis Research (Jan 2027)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-2">Experience.</h2>
+    <p class="text-zinc-400 text-sm mb-8">My Professional Journey.</p>
+
+    <div class="space-y-6 border-l-2 border-indigo-500/30 pl-6 ml-3">
+      <div class="relative glass-card rounded-2xl p-6">
+        <span class="absolute -left-[37px] top-6 w-6 h-6 rounded-full bg-indigo-500 text-white text-xs font-bold flex items-center justify-center shadow-lg shadow-indigo-500/50">1</span>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-lg font-bold text-white">Industrial Attachment Trainee (Data Analytics / AI)</h3>
+          <span class="text-xs px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 font-medium">Oct 2026 – Jan 2027</span>
+        </div>
+        <p class="text-sm text-indigo-400 font-medium mb-3">Brain Machine AI &bull; Agrabad, Chattogram</p>
+        <ul class="text-sm text-zinc-400 space-y-1.5 list-disc list-inside">
+          <li>Cleaned, organized, and validated 5 structured datasets using Excel, SQL, and Python.</li>
+          <li>Built structured data summaries and analytical documentation for weekly stakeholder reporting.</li>
+        </ul>
+      </div>
+
+      <div class="relative glass-card rounded-2xl p-6">
+        <span class="absolute -left-[37px] top-6 w-6 h-6 rounded-full bg-purple-500 text-white text-xs font-bold flex items-center justify-center shadow-lg shadow-purple-500/50">2</span>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+          <h3 class="text-lg font-bold text-white">Data Analytics Intern</h3>
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20 font-medium">Dec 2026 – Jan 2027</span>
+        </div>
+        <p class="text-sm text-purple-400 font-medium mb-3">SWYNEX Technologies &bull; Remote</p>
+        <ul class="text-sm text-zinc-400 space-y-1.5 list-disc list-inside">
+          <li>Audited and cleaned retail transaction records (483 valid records, $699,180.00 net revenue).</li>
+          <li>Collaborated on profitability tracking and translated raw operational figures into actionable recommendations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Education.</h2>
+    <div class="space-y-4">
+      <div class="glass-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h3 class="font-bold text-white">B.Sc. in Computer Science and Engineering (CSE)</h3>
+          <p class="text-sm text-zinc-400">BGC Trust University Bangladesh &bull; Completed (Result Awaited; Thesis Defended: Jan 2027)</p>
+        </div>
+        <span class="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 w-fit">CGPA: 3.30 / 4.00</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h3 class="font-bold text-white">HSC — Science</h3>
+          <p class="text-sm text-zinc-400">Shah Mohsen Aulia Degree College &bull; 2019</p>
+        </div>
+        <span class="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-zinc-800 text-zinc-300 w-fit">GPA: 3.17 / 5.00</span>
+      </div>
+      <div class="glass-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h3 class="font-bold text-white">SSC — Science</h3>
+          <p class="text-sm text-zinc-400">Bhaktiapara Char Peer Aulia (R.) High School &bull; 2017</p>
+        </div>
+        <span class="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-zinc-800 text-zinc-300 w-fit">GPA: 4.82 / 5.00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-16 px-5 max-w-5xl mx-auto reveal">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-2">Let's Connect.</h2>
+    <p class="text-zinc-400 text-sm mb-8">Open to entry-level Data Analyst, BI, and internship opportunities.</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <a href="mailto:rahaman.minhajur.official@gmail.com" class="glass-card rounded-2xl p-5 flex items-center gap-4">
+        <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center text-lg"><i class="fa-solid fa-envelope"></i></div>
+        <div class="overflow-hidden">
+          <div class="text-xs text-zinc-400">Email</div>
+          <div class="text-sm font-semibold text-white truncate">rahaman.minhajur.official@gmail.com</div>
+        </div>
+      </a>
+      <a href="tel:+8801575854277" class="glass-card rounded-2xl p-5 flex items-center gap-4">
+        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg"><i class="fa-solid fa-phone"></i></div>
+        <div>
+          <div class="text-xs text-zinc-400">Phone</div>
+          <div class="text-sm font-semibold text-white">+880 1575-854277</div>
+        </div>
+      </a>
+      <div class="glass-card rounded-2xl p-5 flex items-center gap-4">
+        <div class="w-11 h-11 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center text-lg"><i class="fa-solid fa-location-dot"></i></div>
+        <div>
+          <div class="text-xs text-zinc-400">Location</div>
+          <div class="text-sm font-semibold text-white">Khulshi-1, Chattogram, BD</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-zinc-500 mt-14">&copy; 2026 Minhajur Rahaman. Built for Data Analytics &amp; BI.</p>
+  </section>
+
+  <!-- FLOATING BOTTOM DOCK -->
+  <nav class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-[#121216]/85 border border-white/10 backdrop-blur-xl px-3 py-2.5 rounded-full flex items-center gap-1.5 shadow-2xl shadow-black/80">
+    <a href="#home" data-section="home" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition nav-active" title="Home"><i class="fa-solid fa-house text-sm"></i></a>
+    <a href="#about" data-section="about" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="About"><i class="fa-regular fa-user text-sm"></i></a>
+    <a href="#skills" data-section="skills" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="Skills"><i class="fa-solid fa-microchip text-sm"></i></a>
+    <a href="#projects" data-section="projects" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="Projects"><i class="fa-solid fa-folder-open text-sm"></i></a>
+    <a href="#experience" data-section="experience" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="Experience"><i class="fa-solid fa-briefcase text-sm"></i></a>
+    <a href="#education" data-section="education" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="Education"><i class="fa-solid fa-graduation-cap text-sm"></i></a>
+    <a href="#contact" data-section="contact" class="nav-link w-10 h-10 rounded-full flex items-center justify-center text-zinc-400 hover:text-white transition" title="Contact"><i class="fa-regular fa-envelope text-sm"></i></a>
+  </nav>
+
+  <script>
+    // Active Dock Highlight (with bottom-of-page fix for Contact icon)
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function updateActiveNav() {
+      let current = 'home';
+      const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 60;
+
+      if (nearBottom) {
+        current = 'contact';
+      } else {
+        sections.forEach(sec => {
+          if (window.scrollY >= sec.offsetTop - 220) {
+            current = sec.getAttribute('id');
+          }
+        });
+      }
+
+      navLinks.forEach(link => {
+        link.classList.remove('nav-active');
+        if (link.dataset.section === current) {
+          link.classList.add('nav-active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav);
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.forEach(l => l.classList.remove('nav-active'));
+        link.classList.add('nav-active');
+      });
+    });
+
+    // Scroll Reveal Animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
